@@ -1,5 +1,23 @@
 # Trace — Digital Forensics Workspace
 
+Trace is a lightweight browser app for organizing digital investigation case records. It helps an examiner keep case details, evidence exhibits, and handling events together, then export them for review or backup. It records and checks information about evidence; it does not acquire or store evidence files.
+
+## What it uses
+
+- **HTML, CSS, and JavaScript** in one standalone file. No server, account, or install is needed to run it.
+- The browser **File API** to read a file only when you select it, and the **Web Crypto API** to calculate its SHA-256 hash locally.
+- **Browser local storage** for case records, plus browser downloads to export case JSON and custody CSV files.
+
+## How it can help
+
+- Keep a case ID, title, lead, organization, and status in one workspace.
+- Register exhibits with their source, description, handling method, and a recorded hash.
+- Make a time-ordered record of evidence receipt, transfer, access, examination, storage, and release.
+- Compare a selected file with an exhibit's recorded SHA-256 value and log the result.
+- Export records so they can be backed up or reviewed in other tools.
+
+This can make routine documentation easier to organize and help an examiner notice when a selected file does not match its recorded hash. It does not prove where a file came from or make a case record tamper-proof.
+
 ## Use the app from GitHub
 
 GitHub displays the HTML source code; its file preview does not run the app. To use it:
